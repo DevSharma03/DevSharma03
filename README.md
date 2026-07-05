@@ -163,9 +163,13 @@ Currently pursuing a **B.Tech in Artificial Intelligence & Data Science** and ac
 ## 🏆 Achievements
 
 **Published Research** — LifeSync in ICSICE Conference 2026
+
 **Best Final Year Project Award** — B.Tech 2022–26 cohort at University
+
 **1st Rank** — Ideathon & Project Demonstration, inter-university event at Ajeenkya DY Patil University
+
 **IBM Certified** — Gen AI Professional
+
 **OpenEDG Certified** — Python Professional
 
 ---
