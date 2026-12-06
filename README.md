@@ -1,201 +1,119 @@
-<h1 align="center">Hi, I'm Devashish Sharma 👋</h1>
+<div align="center">
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer+%C2%B7+Data+Scientist;Building+RAG+%2B+Agentic+AI+Systems;GNN-based+Threat+Detection+%C2%B7+MLOps" alt="Typing SVG" />
-</p>
+# Devashish Sharma
 
-<p align="center">
-I build scalable, production-ready AI systems using Machine Learning, NLP, LLMs, and Cloud technologies.
-</p>
+### AI + Security Engineer · I build ML systems that detect attacks and platforms that automate security work
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/devsharma09/">
-    <img src="https://img.shields.io/badge/LinkedIn-Devashish_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:work.devashishsharma09@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/DevSharma03">
-    <img src="https://img.shields.io/badge/GitHub-DevSharma03-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/devsharma09/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:work.devashishsharma09@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Based_in-India-1f6feb?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open_to-AI%2FML_%26_Security_Engineering_roles-2ea44f?style=for-the-badge"/>
 
+</div>
 
 ---
 
-## 👋 About Me
+## ⚡ At a glance
 
-I'm an **AI/ML Engineer & Data Scientist** focused on building **production-ready, real-world AI systems** — from research and experimentation to deployment and scale.
-
-Currently pursuing a **B.Tech in Artificial Intelligence & Data Science** and actively working on **impact-driven, production-grade AI platforms**.
-
-**Core Areas of Focus:**
-- 🧠 **LLMs & Agentic AI** – RAG systems, multi-agent architectures, prompt engineering
-- 🤖 **Machine Learning** – Supervised & unsupervised learning, advanced model optimization
-- 📊 **NLP & Transformers** – Text classification, semantic analysis, transformer models
-- ☁️ **Cloud & MLOps** – AWS, GCP, Docker, CI/CD, scalable deployments
-- 💻 **Full-Stack AI** – End-to-end AI-powered platforms from backend to frontend
-
----
-
-## 🧠 Core Expertise
-
-| Area | Technologies |
+| | |
 |---|---|
-| **LLMs & Agentic AI** | RAG · LangChain · LangGraph · Prompt Engineering · Multi-Agent Systems |
-| **Machine Learning** | Classification · Clustering · Regression · Feature Engineering · Model Evaluation |
-| **NLP** | Text Preprocessing · Embeddings · Transformers (BERT, RoBERTa) · Text Classification · Semantic Analysis |
-| **MLOps & Deployment** | FastAPI · Docker · CI/CD Pipelines · Scalable Model Serving |
-| **Cloud Platforms** | AWS (EC2, Lambda, Bedrock, SageMaker) · GCP (Compute Engine, Vertex AI) |
-| **Full-Stack** | Python · Node.js · Express.js · React.js · MongoDB · PostgreSQL · GraphQL |
-| **Languages** | Python · Java · JavaScript · SQL · R |
-| **ML Frameworks** | Scikit-learn · TensorFlow · PyTorch · spaCy · NLTK · LightGBM |
-| **Data & Databases** | Pandas · NumPy · ETL · EDA · Vector Databases (Pinecone, ChromaDB) · MySQL |
+| **Now** | Forward Deployed Engineer, leading architecture and core development of an in-house security testing platform that replaces commercial VAPT, network and infrastructure assessment tools |
+| **Before** | Data Science Intern at Quick Heal (cybersecurity ML on terabyte-scale telemetry), AI Intern, Full-Stack Developer Intern |
+| **Focus** | Agentic LLM systems · ML for threat detection · Security automation · Production backends |
+| **Recognition** | 📄 Published research (ICSICE 2026) · 🏆 Best Final Year Project Award · 🥇 1st Rank, inter-university hackathon |
+| **Certified** | IBM Generative AI Professional · OpenEDG Python Professional |
 
 ---
 
-## 🧪 Experience Snapshot
+## 🛡️ What I do
 
-**🔒 Data Science Intern — Quick Heal Technologies Ltd.** *(Jul – Dec 2025)*
-- Rearchitected a Security Intelligence Assistant enabling cross-agent queries, cutting latency **25%** via a shared-memory orchestration layer on AWS Bedrock (Claude Haiku) + Lambda
-- Built a hybrid **GNN Autoencoder + BiLSTM** to catch stealth lateral-movement attacks — **97.3% accuracy**, **40% fewer false positives**
-- Shipped **4 production cybersecurity systems** at **95%+ accuracy** on terabyte-scale telemetry, end-to-end from feature engineering to AWS deployment
+**Security platform engineering**
+- Architect a modular security-testing platform: an adapter interface and orchestrator (workflow registry, scheduler, workers, retries) so new modules plug in without core changes
+- Every request passes a FastAPI gateway with JWT, RBAC and audit logging
+- Rebuilt a web-app VAPT automation module (OWASP testing, Burp Suite, Playwright) from a monolith into a client-server architecture
+- Built a firewall configuration audit engine for Palo Alto, FortiGate and SonicWall: pulls policy over REST, checks it against CIS or client baselines, and stores every PASS/FAIL/REVIEW verdict with raw config evidence
+- Building a vulnerability management module that deduplicates Tenable, Qualys and Nipper findings, maps assets to CMDB owners, ranks fixes by business risk, and automates SLAs and Jira tickets
 
-**🤖 AI Intern — Ashwini Plast** *(Feb – Jun 2026)*
-- Built an **XGBoost** churn/classification model (**93%+ accuracy**) to flag at-risk products & customers from messy Excel data
-- Shipped a **locally-deployed LLM assistant (Docker)** letting business users query Excel data in natural language — zero external API cost, data stays private
+**Machine learning for security** (Quick Heal)
+- Hybrid **GNN autoencoder + BiLSTM** on 14-day event windows to detect lateral movement: **40% fewer false positives**
+- Re-architected a multi-agent LLM Security Intelligence Assistant around shared-memory orchestration (Claude Haiku on AWS Bedrock, Lambda modules): **25% lower latency**
+- Delivered **4 production detection systems** with end-to-end ML pipelines, CI/CD and AWS deployment on terabyte-scale telemetry
 
-**💼 Full-Stack Developer Intern — CariKture Pvt. Ltd.** *(Jun 2024 – Jan 2025)*
-- Delivered **4 full-stack applications** with React.js, Express.js & RESTful APIs across the full Agile SDLC
-- Improved frontend performance via code splitting, caching & reusable component architecture
-
----
-
-## 🧪 Featured Projects
-
-### 🔹 [LifeSync](https://github.com/DevSharma03/LifeSync) — AI-Powered Productivity & Life Analytics Platform
-
-**Tech Stack:** Python, spaCy, LightGBM, GaussianMixture, LLMs (Groq), FastAPI, React.js, Express.js, MongoDB
-
-**What I Built:**
-- Full-stack platform helping users improve health, finances, productivity, and well-being through intelligent habit and goal tracking
-- RAG-based AI assistant leveraging orchestrator-worker architecture for scalable, personalized insights
-- ML models for score generation and user behavior clustering
-
-**Key Achievements:**
-- ✅ **95%+ Accuracy** on ML models for user clustering and personalized scoring
-- ✅ **Synthetic + Real-Time Data Pipeline** for enhanced model generalization and performance
-- ✅ **Multi-Agent AI System** delivering personalized, data-driven insights at scale
-- ✅ **Published Research** at ICSICE Conference 2026 · 🏆 Best Final Year Project Award
+**Applied AI**
+- XGBoost risk classifier with **93% recall** on the at-risk class, served through FastAPI
+- RAG assistant over business Excel data (structured retrieval, Groq-hosted LLMs), containerized with Docker and run locally to cut hosting cost
 
 ---
 
-### 🔹 [ApplyXpert](https://github.com/DevSharma03/ApplyXpert) — ATS Resume Analyzer (NLP)
+## 🧰 Stack
 
-**Tech Stack:** Python, spaCy, scikit-learn, TF-IDF, React.js, Node.js, Express.js, MongoDB, FastAPI
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square"/>
+</p>
 
-**What I Built:**
-- End-to-end NLP-based resume analyzer with interactive UI for resume-to-job comparison
-- Personalized AI-driven feedback engine to improve CV quality and job alignment
-- Semantic matching system between resumes and job descriptions
-
-**Key Achievements:**
-- ✅ **97%+ Accuracy** in CV-to-job description alignment and matching
-- ✅ **Real-Time Analysis** enabling immediate feedback and optimization suggestions
-- ✅ **End-to-End NLP Pipeline** with TF-IDF vectorization and semantic analysis
-
----
-
-### 🔹 [Network-Traffic-Detection-Model](https://github.com/DevSharma03/Network-Traffic-Detection-Model) — Network Traffic Anomaly Detection (Cybersecurity)
-
-**Tech Stack:** Python, R, FastAPI, Isolation Forest, Leaflet, HTML
-
-**What I Built:**
-- End-to-end network traffic anomaly detection system identifying suspicious patterns and security threats
-- Real-time Leaflet dashboard for visual network analysis and threat mapping
-- FastAPI inference service for scalable threat detection and alert generation
-
-**Key Achievements:**
-- ✅ **94% Detection Accuracy** for network anomalies and security threats
-- ✅ **Real-Time Alert System** enabling faster threat identification and response
-- ✅ **Data-Driven Insights** supporting informed security decisions
+| Area | Tools |
+|---|---|
+| **GenAI & Agents** | LLMs, RAG, multi-agent orchestration, tool calling, MCP, LangChain, LangGraph, LoRA/QLoRA fine-tuning, LLM evaluation, Pinecone, ChromaDB |
+| **ML / DL** | scikit-learn, XGBoost, LightGBM, PyTorch, TensorFlow, GNNs, BiLSTM, feature engineering |
+| **Backend & Frontend** | FastAPI, Express.js, REST, JWT/RBAC, React |
+| **Cloud & DevOps** | AWS (Lambda, Bedrock, SageMaker), Docker, GitHub Actions, CI/CD |
+| **Security** | OWASP Top 10, VAPT, Burp Suite, vulnerability management, CIS benchmarking |
 
 ---
 
-### 🔹 Stealth Lateral Movement Detection (GNN – Research)
+## 🚀 Featured projects
 
-**Tech:** Python · Graph Neural Networks · Docker · AWS
+### 🧭 [LifeSync](https://github.com/DevSharma03/LifeSync) · AI life-balance platform · *published research*
+5-layer microservice platform (React → Express/JWT API → FastAPI ML service → FastAPI LLM agent service → MongoDB) that merges health, finance, productivity and wellness into one Life Score.
+- Cold-start pipeline: 15 onboarding inputs → 41 behavioral features (PCA + Gaussian Mixture clustering)
+- Cascade of 5 LightGBM regressors, **R² 0.98** on a held-out test set
+- Multi-agent counselor (LangChain, Llama 3.3 70B on Groq) with a worker-orchestrator design, shared memory and live profile injection
+- 📄 Presented at **ICSICE 2026** · 🏆 **Best Final Year Project Award**
 
-**What I Built:**
-- Graph-based modeling of enterprise networks for advanced threat detection using GNNs
-- Scalable inference service deployed via FastAPI and Docker on AWS
-- Research-driven approach leveraging GNN architectures for cyber threat analysis
+### 🕸️ [Stealth Lateral Movement Detection](https://github.com/DevSharma03/Stealth_Lateral_Movement_Detection) · GNN research
+Graph-based modeling of enterprise networks to catch stealthy lateral movement, with a FastAPI + Docker inference service.
 
-**Key Achievements:**
-- ✅ **~40% Improvement** in threat detection accuracy compared to traditional methods
-- ✅ **Production-Grade Deployment** on AWS with Docker containerization
-- ✅ **Advanced Network Analysis** using Graph Neural Networks for threat detection
+### 🌐 [Network Traffic Detection](https://github.com/DevSharma03/Network-Traffic-Detection-Model) · Anomaly detection
+Isolation Forest detector with a FastAPI inference service and a real-time Leaflet threat-map dashboard.
 
----
+### 📝 [ApplyXpert](https://github.com/DevSharma03/ApplyXpert) · NLP resume analyzer
+TF-IDF and semantic matching between resumes and job descriptions, with real-time feedback in a React UI.
 
-### 🔹 [Credit_Score_Prediction_Model](https://github.com/DevSharma03/Credit_Score_Prediction_Model) — Credit Risk Classifier (Production ML Microservice)
-
-**Tech Stack:** Python, LightGBM, scikit-learn, FastAPI, Docker
-
-**What I Built:**
-- Designed and deployed a LightGBM-based credit risk prediction system
-- Real-time predictions served through a Dockerized FastAPI microservice with a ReactJS dashboard
-
-**Key Achievements:**
-- ✅ **92% Classification Accuracy** through feature engineering and model optimization
-- ✅ **Production Microservice** with real-time serving via FastAPI + Docker
+### 💳 [Credit Score Prediction](https://github.com/DevSharma03/Credit_Score_Prediction_Model) · ML microservice
+LightGBM credit-risk classifier served through a Dockerized FastAPI service with a React dashboard.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub stats
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=DevSharma03&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF" alt="GitHub Streak Stats"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=DevSharma03&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevSharma03&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=DevSharma03&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-## 🏆 Achievements
+## 🎯 Currently exploring
+Agentic security automation · LLM tool-calling over security data · MCP servers for security tooling · Scalable model serving
 
-**Published Research** — LifeSync in ICSICE Conference 2026
+<div align="center">
 
-**Best Final Year Project Award** — B.Tech 2022–26 cohort at University
+**Open to AI/ML and security engineering roles. Email me or message me on LinkedIn.**
 
-**1st Rank** — Ideathon & Project Demonstration, inter-university event at Ajeenkya DY Patil University
-
-**IBM Certified** — Gen AI Professional
-
-**OpenEDG Certified** — Python Professional
-
----
-
-## 🎯 Currently Exploring
-
-- Agentic AI & LLM automation
-- AI-driven cybersecurity systems
-- AI-driven Agricultural Systems
-- Advanced MLOps & scalable model serving
-- Generative AI + real-time analytics
-
----
-
-## 🤝 Let's Connect
-
-💬 Open to **AI/ML, Data Science, SDE, and Research opportunities**
-📩 Feel free to reach out via **LinkedIn or Email**
-
-⭐ If you like my work, consider following or starring my repositories!
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/devsharma09/">
-    <img src="https://img.shields.io/badge/LinkedIn-Devashish_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:work.devashishsharma09@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+</div>
