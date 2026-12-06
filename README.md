@@ -1,8 +1,6 @@
 <div align="center">
 
-# Devashish Sharma
-
-### AI + Security Engineer · I build ML systems that detect attacks and platforms that automate security work
+<img src="assets/header.svg" alt="Devashish Sharma, AI + Security Engineer" width="100%"/>
 
 <a href="https://www.linkedin.com/in/devsharma09/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:work.devashishsharma09@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -22,6 +20,12 @@
 | **Focus** | Agentic LLM systems · ML for threat detection · Security automation · Production backends |
 | **Recognition** | 📄 Published research (ICSICE 2026) · 🏆 Best Final Year Project Award · 🥇 1st Rank, inter-university hackathon |
 | **Certified** | IBM Generative AI Professional · OpenEDG Python Professional |
+
+---
+
+## 📈 Impact in numbers
+
+<p align="center"><img src="assets/metrics.svg" alt="Impact metrics" width="100%"/></p>
 
 ---
 
@@ -45,23 +49,15 @@
 
 ---
 
+## ⚙️ How I build
+
+<p align="center"><img src="assets/pipeline.svg" alt="Data to features to models to serving to shipping" width="100%"/></p>
+
+---
+
 ## 🧰 Stack
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square"/>
-</p>
+<p align="center"><img src="assets/marquee.svg" alt="Tech stack" width="100%"/></p>
 
 | Area | Tools |
 |---|---|
@@ -112,3 +108,5 @@ Agentic security automation · LLM tool-calling over security data · MCP server
 **Open to AI/ML and security engineering roles. Email me or message me on LinkedIn.**
 
 </div>
+
+<img src="assets/footer.svg" alt="" width="100%"/>
