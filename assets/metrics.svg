@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
-<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00ff9c"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
 <style>.n{font:800 26px 'Segoe UI',Arial,sans-serif;fill:#f0f6fc;text-anchor:middle}.l{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#c9d1d9;text-anchor:middle}.s{font:500 11px 'Segoe UI',Arial,sans-serif;fill:#8b949e;text-anchor:middle}</style></defs>
 <g transform="translate(100,0)">
-<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#00ff9c;#30363d" dur="5s" repeatCount="indefinite"/></rect>
 <circle cx="0" cy="62" r="38" fill="none" stroke="#21262d" stroke-width="6"/>
 <circle cx="0" cy="62" r="38" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 0 62)"><animate attributeName="stroke-dashoffset" from="238.8" to="143.3" dur="1.8s" begin="0s" fill="freeze"/></circle>
 <text x="0" y="71" class="n" opacity="0">40%<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.4s" fill="freeze"/></text>
@@ -11,7 +11,7 @@
 <animateTransform attributeName="transform" type="translate" values="100 0;100 -4;100 0" dur="4s" repeatCount="indefinite"/>
 </g>
 <g transform="translate(300,0)">
-<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#00ff9c;#30363d" dur="6s" repeatCount="indefinite"/></rect>
 <circle cx="0" cy="62" r="38" fill="none" stroke="#21262d" stroke-width="6"/>
 <circle cx="0" cy="62" r="38" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 0 62)"><animate attributeName="stroke-dashoffset" from="238.8" to="179.1" dur="1.8s" begin="0.25s" fill="freeze"/></circle>
 <text x="0" y="71" class="n" opacity="0">25%<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.65s" fill="freeze"/></text>
@@ -20,7 +20,7 @@
 <animateTransform attributeName="transform" type="translate" values="300 0;300 -4;300 0" dur="4.5s" repeatCount="indefinite"/>
 </g>
 <g transform="translate(500,0)">
-<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#00ff9c;#30363d" dur="7s" repeatCount="indefinite"/></rect>
 <circle cx="0" cy="62" r="38" fill="none" stroke="#21262d" stroke-width="6"/>
 <circle cx="0" cy="62" r="38" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 0 62)"><animate attributeName="stroke-dashoffset" from="238.8" to="16.7" dur="1.8s" begin="0.5s" fill="freeze"/></circle>
 <text x="0" y="71" class="n" opacity="0">93%<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.9s" fill="freeze"/></text>
@@ -29,7 +29,7 @@
 <animateTransform attributeName="transform" type="translate" values="500 0;500 -4;500 0" dur="5s" repeatCount="indefinite"/>
 </g>
 <g transform="translate(700,0)">
-<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="8s" repeatCount="indefinite"/></rect>
+<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#00ff9c;#30363d" dur="8s" repeatCount="indefinite"/></rect>
 <circle cx="0" cy="62" r="38" fill="none" stroke="#21262d" stroke-width="6"/>
 <circle cx="0" cy="62" r="38" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 0 62)"><animate attributeName="stroke-dashoffset" from="238.8" to="4.8" dur="1.8s" begin="0.75s" fill="freeze"/></circle>
 <text x="0" y="71" class="n" opacity="0">0.98<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.15s" fill="freeze"/></text>
@@ -38,7 +38,7 @@
 <animateTransform attributeName="transform" type="translate" values="700 0;700 -4;700 0" dur="5.5s" repeatCount="indefinite"/>
 </g>
 <g transform="translate(900,0)">
-<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="-90" y="6" width="180" height="178" rx="12" fill="#161b22" stroke="#30363d"><animate attributeName="stroke" values="#30363d;#00ff9c;#30363d" dur="9s" repeatCount="indefinite"/></rect>
 <circle cx="0" cy="62" r="38" fill="none" stroke="#21262d" stroke-width="6"/>
 <circle cx="0" cy="62" r="38" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 0 62)"><animate attributeName="stroke-dashoffset" from="238.8" to="0.0" dur="1.8s" begin="1s" fill="freeze"/></circle>
 <text x="0" y="71" class="n" opacity="0">4<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.4s" fill="freeze"/></text>
