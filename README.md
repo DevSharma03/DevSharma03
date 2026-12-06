@@ -9,6 +9,8 @@
 
 </div>
 
+<p align="center"><img src="assets/terminal.svg" alt="about.py" width="100%"/></p>
+
 ---
 
 ## ⚡ At a glance
