@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="54" viewBox="0 0 1000 54">
+<defs><clipPath id="c"><rect width="1000" height="54"/></clipPath><style>.mq{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#c9d1d9;text-anchor:middle}</style></defs>
+<g clip-path="url(#c)"><g><animateTransform attributeName="transform" type="translate" from="0 0" to="-1844" dur="40s" repeatCount="indefinite"/>
+<rect x="0" y="10" width="90" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="45" y="32" class="mq">Python</text>
+<rect x="104" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="153.5" y="32" class="mq">FastAPI</text>
+<rect x="217" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="266.5" y="32" class="mq">PyTorch</text>
+<rect x="330" y="10" width="126" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="393" y="32" class="mq">TensorFlow</text>
+<rect x="470" y="10" width="117" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="528.5" y="32" class="mq">LangChain</text>
+<rect x="601" y="10" width="117" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="659.5" y="32" class="mq">LangGraph</text>
+<rect x="732" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="781.5" y="32" class="mq">XGBoost</text>
+<rect x="845" y="10" width="108" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="899" y="32" class="mq">LightGBM</text>
+<rect x="967" y="10" width="81" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1007.5" y="32" class="mq">React</text>
+<rect x="1062" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1111.5" y="32" class="mq">Node.js</text>
+<rect x="1175" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1224.5" y="32" class="mq">MongoDB</text>
+<rect x="1288" y="10" width="63" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1319.5" y="32" class="mq">AWS</text>
+<rect x="1365" y="10" width="90" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1410" y="32" class="mq">Docker</text>
+<rect x="1469" y="10" width="126" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1532" y="32" class="mq">Playwright</text>
+<rect x="1609" y="10" width="126" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1672" y="32" class="mq">Burp Suite</text>
+<rect x="1749" y="10" width="81" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1789.5" y="32" class="mq">OWASP</text>
+<g transform="translate(1844,0)"><rect x="0" y="10" width="90" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="45" y="32" class="mq">Python</text>
+<rect x="104" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="153.5" y="32" class="mq">FastAPI</text>
+<rect x="217" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="266.5" y="32" class="mq">PyTorch</text>
+<rect x="330" y="10" width="126" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="393" y="32" class="mq">TensorFlow</text>
+<rect x="470" y="10" width="117" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="528.5" y="32" class="mq">LangChain</text>
+<rect x="601" y="10" width="117" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="659.5" y="32" class="mq">LangGraph</text>
+<rect x="732" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="781.5" y="32" class="mq">XGBoost</text>
+<rect x="845" y="10" width="108" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="899" y="32" class="mq">LightGBM</text>
+<rect x="967" y="10" width="81" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1007.5" y="32" class="mq">React</text>
+<rect x="1062" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1111.5" y="32" class="mq">Node.js</text>
+<rect x="1175" y="10" width="99" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1224.5" y="32" class="mq">MongoDB</text>
+<rect x="1288" y="10" width="63" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1319.5" y="32" class="mq">AWS</text>
+<rect x="1365" y="10" width="90" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1410" y="32" class="mq">Docker</text>
+<rect x="1469" y="10" width="126" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1532" y="32" class="mq">Playwright</text>
+<rect x="1609" y="10" width="126" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1672" y="32" class="mq">Burp Suite</text>
+<rect x="1749" y="10" width="81" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="1789.5" y="32" class="mq">OWASP</text>
+</g></g></g>
+</svg>
