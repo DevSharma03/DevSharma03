@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+<style>.t{font:700 16px 'Segoe UI',Arial,sans-serif;fill:#f0f6fc;text-anchor:middle}.d{font:500 11px 'Segoe UI',Arial,sans-serif;fill:#8b949e;text-anchor:middle}</style></defs>
+<path d="M100 75H900" stroke="#30363d" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-24" dur="1.5s" repeatCount="indefinite"/></path>
+<g><rect x="20" y="40" width="160" height="70" rx="12" fill="#161b22" stroke="url(#pg)" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".4;1;.4" dur="5s" begin="0s" repeatCount="indefinite"/></rect>
+<text x="100" y="70" class="t">Data</text><text x="100" y="92" class="d">telemetry · tabular · text</text></g>
+<g><rect x="220" y="40" width="160" height="70" rx="12" fill="#161b22" stroke="url(#pg)" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".4;1;.4" dur="5s" begin="1s" repeatCount="indefinite"/></rect>
+<text x="300" y="70" class="t">Features</text><text x="300" y="92" class="d">engineering · graphs</text></g>
+<g><rect x="420" y="40" width="160" height="70" rx="12" fill="#161b22" stroke="url(#pg)" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".4;1;.4" dur="5s" begin="2s" repeatCount="indefinite"/></rect>
+<text x="500" y="70" class="t">Models</text><text x="500" y="92" class="d">GNN · BiLSTM · LLM agents</text></g>
+<g><rect x="620" y="40" width="160" height="70" rx="12" fill="#161b22" stroke="url(#pg)" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".4;1;.4" dur="5s" begin="3s" repeatCount="indefinite"/></rect>
+<text x="700" y="70" class="t">Serve</text><text x="700" y="92" class="d">FastAPI · JWT · RBAC</text></g>
+<g><rect x="820" y="40" width="160" height="70" rx="12" fill="#161b22" stroke="url(#pg)" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".4;1;.4" dur="5s" begin="4s" repeatCount="indefinite"/></rect>
+<text x="900" y="70" class="t">Ship</text><text x="900" y="92" class="d">Docker · AWS · CI/CD</text></g>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M100 75H900"/><animate attributeName="opacity" values="0;1;1;0" dur="6s" begin="0s" repeatCount="indefinite"/></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion dur="6s" begin="2s" repeatCount="indefinite" path="M100 75H900"/><animate attributeName="opacity" values="0;1;1;0" dur="6s" begin="2s" repeatCount="indefinite"/></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion dur="6s" begin="4s" repeatCount="indefinite" path="M100 75H900"/><animate attributeName="opacity" values="0;1;1;0" dur="6s" begin="4s" repeatCount="indefinite"/></circle>
+</svg>
